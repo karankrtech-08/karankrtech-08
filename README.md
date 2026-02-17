@@ -15,7 +15,19 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 # 💫 About Me:
-Hello 👋 I’m Karan Kumar, a passionate Web Developer (MERN STACK) & Full Stack in progress and BCA student in Artificial Intelligence & Data Science at Vivekananda Global University. I enjoy building modern web applications with clean, efficient code and excellent user experiences, while also exploring the transformative power of AI and Cloud Computing.<br><br>💡 My journey so far has been shaped by hands-on projects, industry-recognized certifications, and continuous learning. I’ve earned certifications from AWS Academy, Red Hat Academy, and Microsoft Learn, covering areas like cloud infrastructure, enterprise application development, and machine learning. One of my proudest achievements is developing the Smart AI Assistant for Automated Customer Support, showcased at Technovation-2024, where I combined my knowledge of AI, NLP, and cloud technologies to create an innovative solution.<br><br>🌟 I believe in continuous growth, innovation, and applying technology to solve real-world challenges. My current focus is on deepening my expertise in Cloud Computing, AI, and Full Stack Development, aiming to contribute to impactful, scalable, and future-ready solutions.
+🎓 I’m Karan, an undergraduate student pursuing a Bachelor’s in Computer Applications (BCA) with a specialization in Artificial Intelligence and Data Science. I am highly motivated to build a career in data-driven and software-focused roles, with a strong interest in 📊 Data Analytics and modern web technologies.
+
+📈 I have hands-on experience working with 🐍 Python, 🗄️ SQL, 📊 Excel, and 📉 Power BI for data analysis, data cleaning, and visualization. I enjoy analyzing structured datasets, identifying patterns, and transforming data into meaningful insights that support informed decision-making.
+
+💻 Alongside analytics, I possess a solid foundation in web development, with experience in HTML, CSS, JavaScript, React, Node.js, and MongoDB. This technical background allows me to approach problems from both a business and engineering perspective, strengthening my ability to work with data-intensive applications.
+
+🧠 My academic journey has provided exposure to key domains including Artificial Intelligence, ☁️ Cloud Computing (AWS), and 🔐 Cybersecurity. I also hold certifications in these areas, reflecting my commitment to continuous learning and staying aligned with industry-relevant technologies.
+
+🚀 As an early-career professional, I am focused on strengthening my skills through practical application, real-world projects, and collaborative learning. I value structured problem-solving, attention to detail, and continuous improvement in my work.
+
+🔍 I am actively seeking opportunities such as **Data Analyst roles**, **Data Analyst Internships**, and project-based collaborations where I can contribute my skills, gain hands-on industry experience, and grow as a well-rounded technology professional.
+
+🤝 I am always open to networking, learning from experienced professionals, and contributing to innovative, data-driven, and technology-focused teams. Let’s connect.
 
 
 ## 🌐 Socials:
